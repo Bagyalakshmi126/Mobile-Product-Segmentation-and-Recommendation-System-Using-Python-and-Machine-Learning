@@ -1,5 +1,10 @@
+<img width="1348" height="555" alt="mobileHomepage" src="https://github.com/user-attachments/assets/ef43a8c0-06ad-48f9-921f-eabece844cbe" />
 # Mobile-Product-Segmentation-and-Recommendation-System-Using-Python-and-Machine-Learning
 Data science project analyzing smartphone markets through clustering models, visual analytics, and an optimized similarity recommendation engine.
+<img width="1349" height="596" alt="recommend" src="https://github.com/user-attachments/assets/d43da508-9231-4d02-bd9e-323e9a3f598e" />
+<img width="997" height="436" alt="Eda1" src="https://github.com/user-attachments/assets/71054885-02f1-4d64-9ad1-d8c96433990e" />
+<img width="1335" height="486" alt="Eda" src="https://github.com/user-attachments/assets/798c089a-f1cc-4b9d-82d5-d02bb2cb40ed" />
+<img width="1281" height="488" alt="insight" src="https://github.com/user-attachments/assets/7df0d3b3-af4d-4ea2-9554-cbb831be7283" />
 
 ## 📱 Smartphone Market Analytics & Recommender System
 
